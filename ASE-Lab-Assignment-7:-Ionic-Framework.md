@@ -9,6 +9,7 @@ The main aim of this tutorial is to develop a mashup application using Ionic Fra
 Ionic,WebStorm,Karma,Jasmine,Brackets,Angular JS, HTML, CSS
 
 ## Wireframes:
+
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/wireframe1.PNG)
 
 ## Description:
