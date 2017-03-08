@@ -12,6 +12,8 @@ Ionic,WebStorm,Karma,Jasmine,Brackets,Angular JS, HTML, CSS
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/wireframe1.PNG)
 
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/s1.PNG)
+
 ## Description:
 
 This Application is a combination of three pages namely 1.login Page 2.Registration Page 3.Mash Up Page
