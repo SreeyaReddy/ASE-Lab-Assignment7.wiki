@@ -79,13 +79,21 @@ The Welcome page contains the list of functionalities provided in this applicati
 
 ## Mashup Page:
 
+### Speech to Text Conversion page:
 
+This page contains a microphone, if you click on the microphone the recording starts and will display a message to start speaking all the words you speak gets displayed in the text field. Whenever you want to stop the recording click on the microphone it will stop recording.
+
+### Speech to Text on Web Browser:
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/stt.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/stt1.PNG)
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/stt2.PNG)
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/stt3.PNG)
+
+### Speech to Text on Mobile Emulator:
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/stt4.PNG)
 
