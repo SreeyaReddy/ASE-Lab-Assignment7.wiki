@@ -59,4 +59,10 @@ The Registration page is used to register the user. The registration page contai
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/stt3.PNG)
 
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/stt4.PNG)
+
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/gk2.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/gk3.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/gk4.PNG)
