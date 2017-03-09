@@ -51,17 +51,35 @@ The Login page is used to access the content of the application. The user detail
 
 ## Registration Page:
 
-The Registration page is used to register the user. The registration page contains 5 fields namely 1.Name 2.Email 3.username 4. Password 5. Confirm password.
+The Registration page is used to register the user. The registration page contains 5 fields namely 1.Firstname 2.Lastname 3.Email 4.username 5. Password.
+
+### Registration Page on Web Browser:
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/register1.PNG)
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/register2.PNG)
 
+### Registration Page on Mobile Emulator:
+
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/register3.PNG)
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/register5.PNG)
 
+## Home Page:
+
+The Welcome page contains the list of functionalities provided in this application that are developed using different knowledge services and web services.
+
+### Home Page on Web Browser:
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/home.PNG)
+
+### Home Page on Mobile Emulator:
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/home1.PNG)
+
 ## Mashup Page:
+
+
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/stt.PNG)
 
