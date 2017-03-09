@@ -24,11 +24,12 @@ This Application is a combination of three pages namely 1.login Page 2.Registrat
 ## Index Page:
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/indexp.PNG)
+
 ## Login Page:
 
 The Login page is used to access the content of the application. The user details are the validation that the user has right to access the content of the application. It contains 2 fields namely username and password.
 
-
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/login.PNG)
 
 ## Registration Page:
 
