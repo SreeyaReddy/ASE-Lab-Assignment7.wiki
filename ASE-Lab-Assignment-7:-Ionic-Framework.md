@@ -37,4 +37,8 @@ The Login page is used to access the content of the application. The user detail
 
 The Registration page is used to register the user. The registration page contains 5 fields namely 1.Name 2.Email 3.username 4. Password 5. Confirm password.
 
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/register1.PNG)
+
+![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/register2.PNG)
+
 ## Mashup Page:
