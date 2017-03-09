@@ -6,6 +6,6 @@
 
 * Developed a mashup application using Ionic Framework.
 * Written unit test cases for the developed application.
-* Wiki Page Link:
+* Wiki Page Link: https://github.com/SreeyaReddy/ASE-Lab-Assignment7/wiki/ASE-Lab-Assignment-7:-Ionic-Framework
 
 
