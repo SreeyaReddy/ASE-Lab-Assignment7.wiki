@@ -25,11 +25,11 @@ This Application is a combination of three pages namely 1.login Page 2.Registrat
 
 This page contains two buttons Login and Registration. If you are a new user click on registration and register yourselves. If you are an existing user click on login and directly login with your credentials.
 
-### Index Page of Web Browser:
+### Index Page on Web Browser:
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/indexp.PNG)
 
-### Index Page of Mobile Emulator:
+### Index Page on Mobile Emulator:
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/index1.PNG)
 
@@ -37,13 +37,13 @@ This page contains two buttons Login and Registration. If you are a new user cli
 
 The Login page is used to access the content of the application. The user details are the validation that the user has right to access the content of the application. It contains 2 fields namely username and password.
 
-### Login Page of Web Browser:
+### Login Page on Web Browser:
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/login.PNG)
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/login2.PNG)
 
-### Login Page of Mobile Emulator:
+### Login Page on Mobile Emulator:
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/login3.PNG)
 
@@ -97,7 +97,15 @@ This page contains a microphone, if you click on the microphone the recording st
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/stt4.PNG)
 
+## Google Knowledge Graph API:
+
+Main function of this API is to enhance the google search results much better collected from various sources and also displays the top 20 search results.
+
+### Google Knowledge Graph API on Web Browser:
+
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/gk2.PNG)
+
+### Google Knowledge Graph API on Mobile Emulator:
 
 ![](https://github.com/SreeyaReddy/ASE-Lab-Assignment7/blob/master/Documentation/gk3.PNG)
 
